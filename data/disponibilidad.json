@@ -1,6 +1,6 @@
 {
   "actualizado_en": "2026-12-03",
-  "ultima_ejecucion_utc": "2026-12-03T02:39:26+00:00",
+  "ultima_ejecucion_utc": "2026-12-03T03:09:55+00:00",
   "errores": [
     {
       "club": "New Padel Club",
@@ -37,12 +37,6 @@
       "fecha": "2026-12-08",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=5"
-    },
-    {
-      "club": "Tu Padel Valencia — Picanya",
-      "fecha": "2026-12-09",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.tupadelvalencia.com', port=443): Max retries exceeded with url: /Partidas_Padel.aspx?fecha=2026.12.09 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tupadelvalencia.com', port=443) at 0x75a007d58d50>, 'Connection to www.tupadelvalencia.com timed out. (connect timeout=10)'))"
     },
     {
       "club": "New Padel Club",
@@ -15897,6 +15891,126 @@
               "18:00",
               "19:30",
               "21:00"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "Tu Padel Valencia — Picanya",
+        "zona": "Picanya, Valencia",
+        "url": "https://www.tupadelvalencia.com/Partidas_Padel.aspx",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "17:00",
+              "18:30",
+              "21:30"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "15:30",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "10:00",
+              "11:30"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "09:00",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
             ]
           }
         ]
