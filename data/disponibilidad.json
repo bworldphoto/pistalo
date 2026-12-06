@@ -1,24 +1,12 @@
 {
   "actualizado_en": "2026-12-06",
-  "ultima_ejecucion_utc": "2026-12-06T11:41:46+00:00",
+  "ultima_ejecucion_utc": "2026-12-06T12:09:08+00:00",
   "errores": [
-    {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-06",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
-    },
     {
       "club": "New Padel Club",
       "fecha": "2026-12-06",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=0"
-    },
-    {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-07",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "club": "New Padel Club",
@@ -27,22 +15,10 @@
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=1"
     },
     {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-08",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
-    },
-    {
       "club": "New Padel Club",
       "fecha": "2026-12-08",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=2"
-    },
-    {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-09",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "club": "New Padel Club",
@@ -51,34 +27,16 @@
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=3"
     },
     {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-10",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
-    },
-    {
       "club": "New Padel Club",
       "fecha": "2026-12-10",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=4"
     },
     {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-11",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
-    },
-    {
       "club": "New Padel Club",
       "fecha": "2026-12-11",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=5"
-    },
-    {
-      "club": "Padel Paiporta",
-      "fecha": "2026-12-12",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelpaiporta.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "club": "New Padel Club",
@@ -89,6 +47,124 @@
   ],
   "por_fecha": {
     "2026-12-06": [
+      {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "11:00"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "08:00"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00",
+              "11:30"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": []
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          }
+        ]
+      },
       {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
@@ -114,7 +190,6 @@
               "08:00",
               "11:00",
               "17:00",
-              "18:30",
               "20:00"
             ]
           },
@@ -728,6 +803,7 @@
               "08:30",
               "10:00",
               "11:30",
+              "13:00",
               "14:30",
               "17:30",
               "19:00",
@@ -754,6 +830,7 @@
               "08:30",
               "10:00",
               "11:30",
+              "13:00",
               "14:30",
               "16:00",
               "20:30",
@@ -779,8 +856,8 @@
               "08:30",
               "10:00",
               "11:30",
+              "13:00",
               "14:30",
-              "17:30",
               "19:00",
               "22:00"
             ]
@@ -804,6 +881,7 @@
               "08:30",
               "10:00",
               "11:30",
+              "13:00",
               "14:30",
               "17:30",
               "20:30",
@@ -830,7 +908,6 @@
               "10:30",
               "12:00",
               "15:00",
-              "18:00",
               "19:30",
               "21:00",
               "22:30"
@@ -857,7 +934,6 @@
               "12:00",
               "15:00",
               "16:30",
-              "18:00",
               "21:00",
               "22:30"
             ]
@@ -992,12 +1068,10 @@
               "08:30",
               "10:00",
               "11:30",
+              "13:00",
               "19:00"
             ],
             "duraciones": {
-              "13:00": [
-                90
-              ],
               "14:30": [
                 90
               ],
@@ -1350,12 +1424,10 @@
             "ocupadas": [
               "08:30",
               "10:00",
-              "11:00"
+              "11:00",
+              "13:00"
             ],
             "duraciones": {
-              "13:00": [
-                90
-              ],
               "14:30": [
                 90
               ],
@@ -1666,12 +1738,10 @@
             "ocupadas": [
               "08:30",
               "10:00",
-              "11:30"
+              "11:30",
+              "13:00"
             ],
             "duraciones": {
-              "13:00": [
-                90
-              ],
               "14:30": [
                 90
               ],
@@ -1736,10 +1806,7 @@
               "17:00",
               "17:30",
               "18:00",
-              "18:30",
               "19:00",
-              "19:30",
-              "20:00",
               "20:30",
               "21:00"
             ],
@@ -1747,7 +1814,8 @@
               "08:00",
               "09:00",
               "10:30",
-              "12:00"
+              "12:00",
+              "19:00"
             ],
             "duraciones": {
               "13:30": [
@@ -1778,24 +1846,7 @@
                 90
               ],
               "18:00": [
-                60,
-                90
-              ],
-              "18:30": [
-                60,
-                90
-              ],
-              "19:00": [
-                60,
-                90
-              ],
-              "19:30": [
-                60,
-                90
-              ],
-              "20:00": [
-                60,
-                90
+                60
               ],
               "20:30": [
                 60,
@@ -2156,12 +2207,10 @@
             ],
             "ocupadas": [
               "09:30",
-              "11:30"
+              "11:30",
+              "13:00"
             ],
             "duraciones": {
-              "13:00": [
-                90
-              ],
               "14:30": [
                 90
               ],
@@ -2265,13 +2314,10 @@
               "11:00",
               "11:30",
               "12:00",
-              "12:30"
+              "12:30",
+              "13:00"
             ],
             "duraciones": {
-              "13:00": [
-                60,
-                90
-              ],
               "13:30": [
                 60,
                 90
@@ -2357,6 +2403,137 @@
       }
     ],
     "2026-12-07": [
+      {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "10:30",
+              "18:00",
+              "19:30"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "17:30",
+              "19:00"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "17:30",
+              "19:00"
+            ]
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          }
+        ]
+      },
       {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
@@ -4787,6 +4964,132 @@
     ],
     "2026-12-08": [
       {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "09:00",
+              "10:30"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "08:00",
+              "09:30",
+              "18:30"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00"
+            ]
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          }
+        ]
+      },
+      {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
         "url": "https://www.tupadelvalencia.com/Partidas_Padel.aspx",
@@ -7118,6 +7421,157 @@
     ],
     "2026-12-09": [
       {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "10:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "18:30",
+              "20:00",
+              "21:30"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "18:00",
+              "19:30",
+              "21:00"
+            ]
+          }
+        ]
+      },
+      {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
         "url": "https://www.tupadelvalencia.com/Partidas_Padel.aspx",
@@ -7335,6 +7789,7 @@
               "10:00",
               "11:30",
               "13:00",
+              "17:30",
               "19:00",
               "20:30"
             ]
@@ -9702,6 +10157,154 @@
       }
     ],
     "2026-12-10": [
+      {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "09:00",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "10:00",
+              "11:30",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "10:00",
+              "17:30",
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "18:00",
+              "19:30"
+            ]
+          }
+        ]
+      },
       {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
@@ -12256,6 +12859,149 @@
       }
     ],
     "2026-12-11": [
+      {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "15:30",
+              "17:00",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          }
+        ]
+      },
       {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
@@ -14914,6 +15660,145 @@
       }
     ],
     "2026-12-12": [
+      {
+        "club": "Padel Paiporta",
+        "zona": "Paiporta, Valencia",
+        "url": "https://www.padelpaiporta.com/",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": [
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:00",
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "08:30",
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": []
+          },
+          {
+            "pista": "Pista Exterior",
+            "tipo": "Exterior",
+            "slots": [
+              "09:00",
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00",
+              "22:30"
+            ],
+            "ocupadas": []
+          }
+        ]
+      },
       {
         "club": "Tu Padel Valencia — Picanya",
         "zona": "Picanya, Valencia",
