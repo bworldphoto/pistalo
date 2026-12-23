@@ -1,6 +1,6 @@
 {
   "actualizado_en": "2026-12-23",
-  "ultima_ejecucion_utc": "2026-12-23T06:10:01+00:00",
+  "ultima_ejecucion_utc": "2026-12-23T06:38:11+00:00",
   "errores": [
     {
       "club": "New Padel Club",
@@ -7988,6 +7988,7 @@
               "21:30"
             ],
             "ocupadas": [
+              "08:00",
               "17:00",
               "20:00"
             ]
