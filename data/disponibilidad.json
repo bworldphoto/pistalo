@@ -1,12 +1,24 @@
 {
   "actualizado_en": "2026-12-24",
-  "ultima_ejecucion_utc": "2026-12-24T12:09:41+00:00",
+  "ultima_ejecucion_utc": "2026-12-24T12:38:06+00:00",
   "errores": [
+    {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-24",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
+    },
     {
       "club": "New Padel Club",
       "fecha": "2026-12-24",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=0"
+    },
+    {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-25",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
     },
     {
       "club": "New Padel Club",
@@ -15,10 +27,22 @@
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=1"
     },
     {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-26",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
+    },
+    {
       "club": "New Padel Club",
       "fecha": "2026-12-26",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=2"
+    },
+    {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-27",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
     },
     {
       "club": "New Padel Club",
@@ -27,16 +51,34 @@
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=3"
     },
     {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-28",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
+    },
+    {
       "club": "New Padel Club",
       "fecha": "2026-12-28",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=4"
     },
     {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-29",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
+    },
+    {
       "club": "New Padel Club",
       "fecha": "2026-12-29",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=5"
+    },
+    {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-30",
+      "tipo": "datos_incompletos",
+      "mensaje": "no se ha encontrado ninguna pista en la página — probablemente la web ha cambiado su estructura HTML y el scraper ya no la reconoce."
     },
     {
       "club": "New Padel Club",
@@ -322,209 +364,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
@@ -562,15 +402,12 @@
               "12:00",
               "12:30",
               "13:00",
+              "13:30",
               "14:30",
               "15:00",
               "15:30"
             ],
-            "duraciones": {
-              "13:30": [
-                90
-              ]
-            }
+            "duraciones": {}
           },
           {
             "pista": "Pista 2",
@@ -904,6 +741,7 @@
               "09:00",
               "10:30",
               "12:00",
+              "13:30",
               "15:00",
               "16:30",
               "18:00"
@@ -925,6 +763,7 @@
               "09:00",
               "10:30",
               "12:00",
+              "13:30",
               "16:30",
               "18:00"
             ]
@@ -961,6 +800,7 @@
               "09:00",
               "10:30",
               "12:00",
+              "13:30",
               "16:30",
               "18:00"
             ]
@@ -1924,212 +1764,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ]
-          }
-        ]
+        "pistas": []
       }
     ],
     "2026-12-26": [
@@ -2373,166 +2008,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "15:30",
-              "17:00",
-              "18:30"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "08:00",
-              "09:30"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00"
-            ]
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
@@ -4997,155 +4473,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "08:00",
-              "09:30",
-              "11:00"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "08:00",
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
@@ -7493,160 +6821,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "12:30",
-              "18:30",
-              "20:00"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "18:30"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "16:30",
-              "18:00"
-            ]
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "18:30"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "17:30",
-              "20:30"
-            ]
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
@@ -8065,6 +7240,7 @@
               "09:30",
               "11:00",
               "12:30",
+              "14:00",
               "15:30",
               "17:00",
               "18:30",
@@ -8116,6 +7292,7 @@
               "08:00",
               "09:30",
               "11:00",
+              "12:30",
               "14:00",
               "15:30",
               "17:00",
@@ -8165,7 +7342,6 @@
               "08:30",
               "10:00",
               "11:30",
-              "13:00",
               "14:30",
               "16:00",
               "17:30",
@@ -8240,7 +7416,6 @@
             "ocupadas": [
               "09:00",
               "12:00",
-              "13:30",
               "15:00",
               "16:30",
               "18:00",
@@ -10237,162 +9412,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "20:00"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "18:30"
-            ]
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "17:30",
-              "19:00"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "16:30",
-              "19:30"
-            ]
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "09:30",
-              "14:00",
-              "18:30"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "10:00",
-              "11:30",
-              "14:30",
-              "19:00"
-            ]
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
@@ -12932,6 +11952,8 @@
             ],
             "ocupadas": [
               "09:30",
+              "11:00",
+              "12:30",
               "15:30",
               "20:00"
             ]
@@ -13006,159 +12028,7 @@
         "zona": "Sedaví, Valencia",
         "url": "https://www.padelsedavi.com/partidas/padel",
         "real": true,
-        "pistas": [
-          {
-            "pista": "Pista 1",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "18:30",
-              "20:00"
-            ]
-          },
-          {
-            "pista": "Pista 2",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": []
-          },
-          {
-            "pista": "Pista 3",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00",
-              "20:30"
-            ]
-          },
-          {
-            "pista": "Pista 4",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00",
-              "20:30"
-            ]
-          },
-          {
-            "pista": "Pista 5",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 6",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:30",
-              "12:00",
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ],
-            "ocupadas": [
-              "13:30",
-              "15:00",
-              "16:30",
-              "18:00",
-              "19:30",
-              "21:00"
-            ]
-          },
-          {
-            "pista": "Pista 7",
-            "tipo": "Cubierta",
-            "slots": [
-              "09:30",
-              "11:00",
-              "12:30",
-              "14:00",
-              "15:30",
-              "17:00",
-              "18:30",
-              "20:00",
-              "21:30"
-            ],
-            "ocupadas": [
-              "17:00"
-            ]
-          },
-          {
-            "pista": "Pista 8",
-            "tipo": "Cubierta",
-            "slots": [
-              "10:00",
-              "11:30",
-              "13:00",
-              "14:30",
-              "16:00",
-              "17:30",
-              "19:00",
-              "20:30",
-              "22:00"
-            ],
-            "ocupadas": [
-              "19:00"
-            ]
-          }
-        ]
+        "pistas": []
       },
       {
         "club": "Polideportivo Verge del Carme — Beteró",
