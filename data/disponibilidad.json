@@ -1,6 +1,6 @@
 {
   "actualizado_en": "2026-12-25",
-  "ultima_ejecucion_utc": "2026-12-25T11:39:23+00:00",
+  "ultima_ejecucion_utc": "2026-12-25T12:10:06+00:00",
   "errores": [
     {
       "club": "New Padel Club",
@@ -42,7 +42,7 @@
       "club": "New Padel Club",
       "fecha": "2026-12-31",
       "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='newpadelclub.com', port=443): Read timed out. (read timeout=15)"
+      "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=6"
     }
   ],
   "por_fecha": {
@@ -1614,6 +1614,7 @@
             "ocupadas": [
               "09:00",
               "10:30",
+              "12:00",
               "13:30",
               "16:30",
               "19:30",
@@ -14648,9 +14649,7 @@
               "10:30",
               "11:00",
               "11:30",
-              "12:00",
               "12:30",
-              "13:00",
               "14:00",
               "15:30",
               "17:00",
@@ -14659,6 +14658,7 @@
               "21:30"
             ],
             "ocupadas": [
+              "12:30",
               "14:00",
               "15:30",
               "17:00",
@@ -14696,18 +14696,6 @@
                 90
               ],
               "11:30": [
-                60,
-                90
-              ],
-              "12:00": [
-                60,
-                90
-              ],
-              "12:30": [
-                60,
-                90
-              ],
-              "13:00": [
                 60
               ]
             }
