@@ -1,6 +1,6 @@
 {
   "actualizado_en": "2026-12-25",
-  "ultima_ejecucion_utc": "2026-12-25T17:39:49+00:00",
+  "ultima_ejecucion_utc": "2026-12-25T18:08:24+00:00",
   "errores": [
     {
       "club": "New Padel Club",
@@ -43,6 +43,12 @@
       "fecha": "2026-12-31",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=6"
+    },
+    {
+      "club": "Padel Sedaví",
+      "fecha": "2026-12-25",
+      "tipo": "datos_incompletos",
+      "mensaje": "La web usa clases de estado que el scraper no conoce: partida-comentario. Esas franjas se han marcado como «ocupadas» por seguridad. Revisa qué significan (por ejemplo, un tipo de reserva nuevo)."
     }
   ],
   "por_fecha": {
@@ -791,6 +797,7 @@
               "21:30"
             ],
             "ocupadas": [
+              "08:00",
               "09:30",
               "11:00",
               "12:30",
@@ -2433,10 +2440,12 @@
               "21:00"
             ],
             "ocupadas": [
-              "08:30",
               "10:00"
             ],
             "duraciones": {
+              "08:30": [
+                90
+              ],
               "14:30": [
                 90
               ],
@@ -3692,6 +3701,7 @@
             "ocupadas": [
               "09:30",
               "10:00",
+              "10:30",
               "11:00",
               "11:30",
               "12:00",
@@ -3708,9 +3718,6 @@
               "18:30"
             ],
             "duraciones": {
-              "10:30": [
-                60
-              ],
               "16:30": [
                 90
               ]
