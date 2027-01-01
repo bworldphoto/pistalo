@@ -1,6 +1,6 @@
 {
   "actualizado_en": "2027-01-01",
-  "ultima_ejecucion_utc": "2026-12-31T23:38:10+00:00",
+  "ultima_ejecucion_utc": "2027-01-01T00:09:35+00:00",
   "errores": [
     {
       "club": "New Padel Club",
@@ -31,12 +31,6 @@
       "fecha": "2027-01-05",
       "tipo": "conexión",
       "mensaje": "No se pudo conectar con la web: 404 Client Error: Not Found for url: https://newpadelclub.com/partidas?diferencia=4"
-    },
-    {
-      "club": "Padel Sedaví",
-      "fecha": "2027-01-06",
-      "tipo": "conexión",
-      "mensaje": "No se pudo conectar con la web: HTTPSConnectionPool(host='www.padelsedavi.com', port=443): Read timed out. (read timeout=10)"
     },
     {
       "club": "New Padel Club",
@@ -3817,6 +3811,7 @@
             ],
             "ocupadas": [
               "08:30",
+              "10:00",
               "11:30",
               "13:00",
               "14:30",
@@ -10897,6 +10892,159 @@
               "19:30",
               "21:00",
               "22:30"
+            ]
+          }
+        ]
+      },
+      {
+        "club": "Padel Sedaví",
+        "zona": "Sedaví, Valencia",
+        "url": "https://www.padelsedavi.com/partidas/padel",
+        "real": true,
+        "pistas": [
+          {
+            "pista": "Pista 1",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": [
+              "18:30",
+              "20:00"
+            ]
+          },
+          {
+            "pista": "Pista 2",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": []
+          },
+          {
+            "pista": "Pista 3",
+            "tipo": "Cubierta",
+            "slots": [
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista 4",
+            "tipo": "Cubierta",
+            "slots": [
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "19:00",
+              "20:30"
+            ]
+          },
+          {
+            "pista": "Pista 5",
+            "tipo": "Cubierta",
+            "slots": [
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00"
+            ],
+            "ocupadas": [
+              "19:30",
+              "21:00"
+            ]
+          },
+          {
+            "pista": "Pista 6",
+            "tipo": "Cubierta",
+            "slots": [
+              "10:30",
+              "12:00",
+              "13:30",
+              "15:00",
+              "16:30",
+              "18:00",
+              "19:30",
+              "21:00"
+            ],
+            "ocupadas": [
+              "18:00",
+              "19:30",
+              "21:00"
+            ]
+          },
+          {
+            "pista": "Pista 7",
+            "tipo": "Cubierta",
+            "slots": [
+              "09:30",
+              "11:00",
+              "12:30",
+              "14:00",
+              "15:30",
+              "17:00",
+              "18:30",
+              "20:00",
+              "21:30"
+            ],
+            "ocupadas": []
+          },
+          {
+            "pista": "Pista 8",
+            "tipo": "Cubierta",
+            "slots": [
+              "10:00",
+              "11:30",
+              "13:00",
+              "14:30",
+              "16:00",
+              "17:30",
+              "19:00",
+              "20:30",
+              "22:00"
+            ],
+            "ocupadas": [
+              "19:00",
+              "20:30"
             ]
           }
         ]
